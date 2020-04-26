@@ -1,4 +1,3 @@
-# Applications
 - Xcode
 - Affinity Designer, Photo and Publisher
 - Chrome
@@ -17,6 +16,7 @@
 - PDF Expert
 
 # Old Applications (most likely unused)
+
 - Coda 2
 - Codekit
 - MAMP
