@@ -14,6 +14,7 @@
 - Microchip (and compilers)
 - Nord VPN
 - PDF Expert
+- Spotify
 
 # Old Applications (most likely unused)
 
